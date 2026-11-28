@@ -31,7 +31,9 @@ jobs:
 
       - name: Build
         env:
-          BASE_PATH: /${{ github.event.repository.name }}/
+          # Served from the site root at https://taschendolmetscher.org
+          # (public/CNAME tells GitHub Pages which domain to use)
+          BASE_PATH: /
           PORT: 3000
           NODE_ENV: production
         run: pnpm build

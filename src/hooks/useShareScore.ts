@@ -1,6 +1,6 @@
 import { useState } from 'react'
 
-export const GAME_URL = 'https://nina-mir.github.io/taschen-dolmetcher/'
+export const GAME_URL = 'https://taschendolmetscher.org/'
 
 /**
  * Shares text with the game's link: the phone's share sheet where there is

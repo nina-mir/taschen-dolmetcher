@@ -19,7 +19,7 @@ the photographers and artists who recorded what those phrases were really for.
 
 It is a vocabulary deck and an act of witness, in the same interface.
 
-**[→ Play](https://nina-mir.github.io/taschen-dolmetcher/)** · **[Archive](https://nina-mir.github.io/taschen-dolmetcher/#/archive)** · **[Sources](https://nina-mir.github.io/taschen-dolmetcher/#/sources)** · **[For teachers](docs/TEACHERS.md)**
+**[→ Play](https://taschendolmetscher.org/)** · **[Archive](https://taschendolmetscher.org/#/archive)** · **[Sources](https://taschendolmetscher.org/#/sources)** · **[For teachers](docs/TEACHERS.md)**
 
 ---
 
@@ -42,7 +42,7 @@ Kupferman, Haskiel Kujawski, Naomi Judkowski, Marko Behar, Giacomo Manzù.
 
 Every photograph and passage is credited, with links to the holding
 archive or the book, on the
-[Sources](https://nina-mir.github.io/taschen-dolmetcher/#/sources) page.
+[Sources](https://taschendolmetscher.org/#/sources) page.
 Content advisory lives in [`docs/TEACHERS.md`](docs/TEACHERS.md), which is
 useful whether or not you teach.
 
@@ -57,7 +57,7 @@ useful whether or not you teach.
   end of each round.
 - Progress is saved in your browser, so you can stop and come back.
 - Rather look and read than play? The
-  [Archive](https://nina-mir.github.io/taschen-dolmetcher/#/archive) shows
+  [Archive](https://taschendolmetscher.org/#/archive) shows
   every photograph and passage without the quiz.
 
 ## Status
