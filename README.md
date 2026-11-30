@@ -120,7 +120,7 @@ See [`CONTRIBUTING.md`](CONTRIBUTING.md) for a map of the code.
 
 The most useful contributions right now are not code:
 
-1. Alt text for the 32 archival images that still lack it
+1. Reviewing and improving the alt text for the archival images
 2. Native-speaker review of the German and Russian translations
 3. Corrections to historical attributions and dates
 
