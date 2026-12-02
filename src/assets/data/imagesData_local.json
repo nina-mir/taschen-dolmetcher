@@ -49,33 +49,38 @@
     "sourceUrl": "https://scma.smith.edu/blog/grief-humanity-dmitri-baltermants-world-war-ii",
     "imgCaption": "Carting the Dead, Kerch, Crimea, January 1943; print 2003. Gelatin silver print.",
     "photog": "Dmitri Baltermants. Russian, 1912-1990.",
+    "altText":"Three women in headscarves and winter coats pushing a wooden cart piled with dead bodies across flat, muddy land during daytime.",
     "_originalUrl": "https://scma.smith.edu/sites/default/files/baltermants%20in%20text%203.jpg"
   },
   {
     "imgUrl": "images/007-in-the-bitter-days-of-retreat-dnepropetrovsk-region-1941.png",
     "sourceUrl": "https://www.culture.ru/materials/258137/12-legendarnykh-voennykh-snimkov",
-    "imgCaption": "In the bitter days of retreat, Dnepropetrovsk region, 1941",
+    "imgCaption": "In the bitter days of retreat during 1941, Dnepropetrovsk region, Ukrain. (Officially renamed Dnipro in May 2016 to comply with Ukraine's 2015 decommunization laws.)",
     "photog": "Yakov Khalip. Russian, 1908-1980.",
+    "altText":"A peasant family flees along a muddy road: a barefooted man hauls a heavily loaded handcart by its shafts while a barefoot woman pushes from behind, with small children riding on the bundles.",
     "_originalUrl": "https://cdn.culture.ru/images/c59182b7-9168-5cb9-8092-0b8b0c56f819/c_fill,g_center/10-png"
   },
   {
     "imgUrl": "images/008-grief-mass-execution-site-kerch-crimea-january-2-1942.jpg",
     "sourceUrl": "https://ru.wikipedia.org/wiki/%D0%93%D0%BE%D1%80%D0%B5_%28%D1%84%D0%BE%D1%82%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%8F%29",
-    "imgCaption": "Grief. Mass execution site, Kerch, Crimea, January 2, 1942",
+    "imgCaption": "Grief. Mass execution site, Kerch, Crimea, January 2, 1942. The photograph gained international acclaim in the 1960s after Italian photographer Caio Mario Garrubba discovered it in Baltermants's archives during the Khrushchev Thaw and included it in a European exhibition.",
     "photog": "Dmitri Baltermants. Russian, 1912-1990.",
+    "altText": "Women search a muddy field strewn with bodies under a dark, stormy sky; in the foreground an elderly woman in a headscarf stretches out her arms in grief over the dead.",
     "_originalUrl": "https://upload.wikimedia.org/wikipedia/ru/7/7f/%D0%93%D0%BE%D1%80%D0%B5.jpg"
   },
   {
     "imgUrl": "images/009-alexander-kots-and-the-state-darwin-museum-staff-hide-museum-items-moscow-1941.jpg",
     "sourceUrl": "https://www.culture.ru/materials/119881/muzeinaya-evakuaciya-v-velikuyu-otechestvennuyu-voinu",
     "imgCaption": "Alexander Kots and the State Darwin Museum staff hide museum items. Moscow, 1941",
-    "_originalUrl": "https://b1.culture.ru/c/470212.800xp.jpg"
+    "_originalUrl": "https://b1.culture.ru/c/470212.800xp.jpg",
+    "altText": "Museum staff in work coats push a large stuffed bison through a gallery of display cases, among stuffed swans, geese and other animals waiting to be hidden."
   },
   {
     "imgUrl": "images/010-stacking-the-evacuated-funds-of-the-historical-library-moscow-july-1941.jpg",
     "sourceUrl": "https://www.culture.ru/materials/119881/muzeinaya-evakuaciya-v-velikuyu-otechestvennuyu-voinu",
     "imgCaption": "Stacking the evacuated funds of the Historical Library. Moscow, July 1941",
-    "_originalUrl": "https://b1.culture.ru/c/470213.800xp.jpg"
+    "_originalUrl": "https://b1.culture.ru/c/470213.800xp.jpg",
+    "altText": "Library workers, mostly women, pack books into wooden crates in a cramped storge room stacked with boxes."
   },
   {
     "imgUrl": "images/011-the-students-of-the-vaganova-ballet-academy-leningrad-evacuated-to-molotov-ura.png",
@@ -150,8 +155,9 @@
   {
     "imgUrl": "images/021-a-group-of-soviet-partisans-during-a-lull-in-the-fighting.jpg",
     "sourceUrl": "https://www.infocenters.co.il/gfh/notebook.asp?lang=ENG&dlang=ENG&module=search&page=criteria&rsvr=1&param=%3Crsvr_ser%3E@@4@@3@@6@@2@@15@@5@@7@@1@@16@@12@@14%3C/%3E%3Csearch_type%3Eglobal%3C/%3E%3Cdlang%3EENG%3C/%3E%3Cnrsvr%3EY%3C/%3E%3Csort%3ERE@A%3C/%3E%3Ces_query_reuse_id%3E7%3C/%3E%3Cquantity%3E10%3C/%3E%3Cstart_entry%3E51%3C/%3E%3Cnum_of_items%3E1426%3C/%3E%3Cthumb%3E0%3C/%3E%3Csmode%3Edts%3C/%3E%3Cnob%3E-7%3C/%3E%3Cview%3Ealbum%3C/%3E%3Cbook_id%3E90987%3C/%3E&param2=&site=gfh",
-    "imgCaption": "A group of Soviet partisans during a lull in the fighting.",
+    "imgCaption": "A group of Soviet partisans dancing during a lull in the fighting. The female musician is playing a Russian domra (or a Soviet-era flat-back mandolin).",
     "photog": "Yakov Davidson",
+    "altText": "A group of Soviet partisans circling around two comrades dancing during a break in the fighting. The female musician is playing a Russian domra (or a Soviet-era flat-back mandolin)." ,
     "_originalUrl": "https://www.infocenters.co.il/gfh/multimedia/GFH/0000092217/0000092217_1_web.jpg"
   },
   {
@@ -537,9 +543,9 @@
   {
     "imgUrl": "images/070-untitled-leningrad-june-22-1941-december-31-1941.jpg",
     "sourceUrl": "https://russiainphoto.ru/search/photo/years-1941-1943/?tag_tree_ids=12873&index=10&page=10&paginate_page=10",
-    "imgCaption": "Untitled, Leningrad (June 22, 1941 - December 31, 1941) ",
-    "photog": "",
-    "altText": "",
+    "imgCaption": "Group of men in civilian clothing learning how to use a rifle weapon, Leningrad, Soviet",
+    "photog": "Frame grab from a film shot during June 22, 1941 &mdash; December 31, 1941 by MAMM / MDF (Multimedia Art Museum, Moscow / Moscow House of Photography)",
+    "altText": "Group of men learning how to use a rifle weapon.",
     "_originalUrl": "https://735606.selcdn.ru/thumbnails/photos/c/a/r/car52b32ed8ab0fd_1024.jpg"
   },
   {
