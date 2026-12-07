@@ -97,7 +97,6 @@ body {
 
 @theme inline {
   --font-garamond-pp: "garamond-premier-pro", serif;
-  --font-aktiv-grotesk: "aktiv-grotesk", sans-serif;
   --font-gyst: "gyst-variable", sans-serif;
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
