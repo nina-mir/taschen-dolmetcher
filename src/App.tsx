@@ -81,7 +81,7 @@ function App() {
     observer.observe(footer)
     return () => observer.disconnect()
   }, [])
-  const { handleShare, copied } = useShareScore(correct, incorrect, TOTAL_QUESTIONS)
+  const { handleShare, copied } = useShareScore(correct, TOTAL_QUESTIONS)
 
   const handleLanguageChange = (from: LanguageType, to: LanguageType) => {
     if (from !== to) {
@@ -176,6 +176,7 @@ function App() {
           {okayChoices && (
             <QuestionsContainer
               key={gameKey}
+              score={correct}
               toLanguage={toLanguage}
               fromLanguage={fromLanguage}
               qFormat={qFormat}

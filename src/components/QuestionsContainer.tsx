@@ -14,6 +14,7 @@ import SolvedCard from '@/components/round/SolvedCard';
 
 import knuthRandomizer from '@/utils/helpers'
 import { loadGame, saveGame, Outcome } from '@/utils/savedGame'
+import { scoreMessage } from '@/hooks/useShareScore'
 
 interface QuestionsContainerProps {
   fromLanguage: LanguageType;
@@ -24,6 +25,8 @@ interface QuestionsContainerProps {
   onNewGame: () => void;
   /** Asks first, then starts a fresh game. */
   onStartOver: () => void;
+  /** Correct answers so far this game, for the share message. */
+  score: number;
 }
 
 const TOTAL = data.length
@@ -88,7 +91,7 @@ function phraseIn(dataIdx: number, language: LanguageType): string {
  *
  * Progress is saved in the browser after every step (see utils/savedGame.ts).
  */
-const QuestionsContainer = ({ fromLanguage, toLanguage, qFormat, onAnswer, onNewGame, onStartOver }: QuestionsContainerProps) => {
+const QuestionsContainer = ({ fromLanguage, toLanguage, qFormat, onAnswer, onNewGame, onStartOver, score }: QuestionsContainerProps) => {
   const [start] = useState(initialGame)
 
   // Shuffled once per game. The question order keeps data + multipleChoiceData
@@ -248,7 +251,7 @@ const QuestionsContainer = ({ fromLanguage, toLanguage, qFormat, onAnswer, onNew
           onRetry={() => startRound(toReviewPositions, true)}
           onPlayAgain={onNewGame}
           onStartOver={onStartOver}
-          shareMessage={`I got ${firstTry} of ${roundItems.length} right first time in ${isReview ? 'a review round' : `round ${roundNumber}`} of Taschen-Dolmetscher, a game built on a WW2 German-Russian phrasebook.`}
+          shareMessage={scoreMessage(score, TOTAL)}
         />
       </div>
     )
